@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Application</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Quiz Application</h1>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress" id="progress"></div>
+                </div>
+                <span id="progress-text">Question 1 of 5</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="quiz-container" id="quiz-container">
+                <div class="question-section">
+                    <h2 id="question-number">Question 1</h2>
+                    <p id="question-text">Loading question...</p>
+                </div>
+                
+                <div class="options-section" id="options-container">
+                    <!-- Options will be dynamically added here -->
+                </div>
+
+                <div class="feedback-section" id="feedback-section" style="display: none;">
+                    <p id="feedback-message"></p>
+                </div>
+
+                <div class="navigation-section">
+                    <button id="prev-btn" class="nav-btn">Previous</button>
+                    <button id="next-btn" class="nav-btn">Next</button>
+                    <button id="submit-btn" class="nav-btn" style="display: none;">Submit Quiz</button>
+                </div>
+            </div>
+
+            <div class="results-container" id="results-container" style="display: none;">
+                <h2>Quiz Completed!</h2>
+                <p>Your Score: <span id="score"></span></p>
+                <p>Total Questions: <span id="total-questions"></span></p>
+                <div id="review-section">
+                    <h3>Review Your Answers:</h3>
+                    <ul id="review-list"></ul>
+                </div>
+                <button id="restart-btn" class="nav-btn">Restart Quiz</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
